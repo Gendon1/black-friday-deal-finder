@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171310">
+<title>BargainHound — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="36 real Black Friday and Cyber Monday deals, price-checked 27 Nov 2026, with an honest verdict on whether each one is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <h1>Bargain<span class="hound">Hound</span></h1>
+  <p>Black Friday &amp; Cyber Monday 2026 — 36 deals, price-checked <span id="checked-at">27 Nov 2026</span></p>
+</header>
+
+<section class="controls" aria-label="Find a deal">
+  <div class="row">
+    <input type="search" id="search" placeholder="Search a product, store or category…" aria-label="Search deals">
+    <select id="store" aria-label="Filter by store"></select>
+    <select id="discount" aria-label="Minimum discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="verdict" aria-label="Filter by verdict">
+      <option value="All">Any verdict</option>
+      <option value="new-low">New low only</option>
+      <option value="strong">Strong deals</option>
+      <option value="fair">Fair deals</option>
+      <option value="watch">Check the list price</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="discount">Biggest discount first</option>
+      <option value="saved">Most dollars saved</option>
+      <option value="verdict">Best verdict first</option>
+      <option value="price-low">Lowest price first</option>
+      <option value="price-high">Highest price first</option>
+    </select>
+  </div>
+  <div id="categories" role="group" aria-label="Filter by category"></div>
+  <button type="button" id="clear-filters">Clear all filters</button>
+</section>
+
+<p id="summary" aria-live="polite"></p>
+
+<main id="board" aria-label="Deals"></main>
+
+<footer>
+  <h2>How these deals were checked</h2>
+  <p>Every deal on this board was found in a published Black Friday 2026 roundup or retailer release and its price read on 27 November 2026 at 10:00 UTC. Each card names the roundup that reported it, links to the product at the store, and carries the maker's verdict: <strong>New low</strong> means the lowest price ever reported, <strong>Strong deal</strong> a deep real cut, <strong>Fair deal</strong> a routine seasonal cut, and <strong>Check the list price</strong> a cut that looks bigger than it is because the list price was raised first. Prices move fast on Black Friday — confirm the price at the store before you buy.</p>
+  <h2>Sources</h2>
+  <ul>
+    <li>Benzinga via TradingView — Black Friday 2026 tech deals, 27 Nov 2026</li>
+    <li>2nd Shift — Black Friday gaming deals, 26 Nov 2026</li>
+    <li>Product Bible — Amazon Black Friday deals, checked 19 Nov 2026</li>
+    <li>AppleInsider — Black Friday OLED TV deals, 21 Nov 2026</li>
+    <li>The Gadgeteer — Black Friday OLED TV deals, 20 Nov 2026</li>
+    <li>BeastCompare — Black Friday TV deals, checked 15 Nov 2026</li>
+    <li>Best Buy — Black Friday release, 17 Nov 2026</li>
+    <li>Target Black Friday ad, via The Sun Report</li>
+    <li>Yahoo Shopping — Black Friday deals, 22 Nov 2026</li>
+    <li>Tech Research Online — Black Friday sales, 25 Nov 2026</li>
+    <li>Neeshu — Black Friday deals, 21 Nov 2026</li>
+    <li>9to5Google — deals, 12 Nov 2026</li>
+  </ul>
+  <p>BargainHound is an independent deal board. It is not affiliated with Amazon, Best Buy, Walmart, Target, Newegg, or any brand named here.</p>
+</footer>
+</body>
+</html>
